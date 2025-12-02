@@ -1,2 +1,2 @@
-# sustainable-awareness-main
+# Sustainable-Awareness
 website
